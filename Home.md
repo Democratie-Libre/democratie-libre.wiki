@@ -44,3 +44,49 @@ The administrator can delete any public discussion (removal from the database).
 ### View
 
 All the public discussion share the layout Discussion/layout_public_discussion, which inherits from the global layout.
+
+## Private discussions
+
+The PrivateDiscussion class has an $admin and some $members. Only the members can read a private discussion (the admin should always be in the members).
+
+All the actions on a private discussion are in the PrivateDiscussionController.
+
+The security of the private discussion is managed with the PrivateDiscussionVoter.
+
+# Creation
+
+Any logged user can create a private discussion with other chosen users. This can be done through his personal profile.
+
+The AddPrivateDiscussionType form manages the creation of a private discussion. This form has a field for the title of the discussion and an other one to choose among the other users (the members).
+
+The creator of the private discussion is by defaut its administrator (PrivateDiscussion.admin). 
+
+# Modification
+
+The non-admin members can access the discussion through their personal profile (message tab).
+
+It is signaled when there has been some new posts (the members are then placed in PrivateDiscussion.unreaders). The discussion is highlighted.
+
+They can read the discussion and post.
+
+They can get out of the discussion.
+
+# Administration
+
+ The administration of the discussion is done by the administrator of the discussion.
+ 
+ He can edit the discussion (change its title). This is managed by the EditDiscussionType form (notice that this form is common for the edition of the public discussions).
+ 
+ He can lock/unlock the discussion. In this case the members cannot post in it.
+ 
+ He can add a member to the discussion. Notice that this functionnality disappears if all the users of the application are in the discusssion.
+ 
+ He can remove a member from the discussion.
+ 
+ He can delegate his role to another member of the discussion (change administrator). This opens a SelectUserType form.
+ 
+ He can suppress the discussion from the database.
+
+# View
+
+All the private discussions share the layout Discussion/layout_private_discussion, which inherits from the global layout.
