@@ -32,3 +32,4 @@ He can also add a child to an existing theme.
 
 ## Suppression
 
+The suppression of a theme is possible for the general administrator only if the theme does not contain any proposal. It has to displace the proposals somewhere else in the tree before the suppression.
