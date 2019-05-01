@@ -20,8 +20,7 @@ Roots are created through the tree view.
 
 A child of a theme can be created through the view of each theme.
 
-## Modification
-
+## Modification
 The general administrator can edit the themes (modify the title, the image associated, the abstract) and displace them in the tree.
 
 ## Suppression
