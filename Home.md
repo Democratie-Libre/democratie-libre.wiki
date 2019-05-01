@@ -53,7 +53,7 @@ All the actions on a private discussion are in the PrivateDiscussionController.
 
 The security of the private discussion is managed with the PrivateDiscussionVoter.
 
-# Creation
+### Creation
 
 Any logged user can create a private discussion with other chosen users. This can be done through his personal profile.
 
@@ -61,7 +61,7 @@ The AddPrivateDiscussionType form manages the creation of a private discussion. 
 
 The creator of the private discussion is by defaut its administrator (PrivateDiscussion.admin). 
 
-# Modification
+### Modification
 
 The non-admin members can access the discussion through their personal profile (message tab).
 
@@ -71,7 +71,7 @@ They can read the discussion and post.
 
 They can get out of the discussion.
 
-# Administration
+### Administration
 
  The administration of the discussion is done by the administrator of the discussion.
  
@@ -87,6 +87,6 @@ They can get out of the discussion.
  
  He can suppress the discussion from the database.
 
-# View
+### View
 
 All the private discussions share the layout Discussion/layout_private_discussion, which inherits from the global layout.
