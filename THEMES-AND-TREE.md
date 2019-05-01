@@ -8,6 +8,21 @@ The themes are implemented with the Theme class. Its main arguments are a $title
 
 ?? Some other arguments are used to manage the hierarchy relation (Gedmo annotations).
 
-# ROOTS
+## ROOTS
 
 The themes that have no parent form the basis of the tree. They are called roots.
+
+## Creation
+
+The themes are created by the general administrator of the website.
+
+Roots are created through the tree view.
+
+A child of a theme can be created through the view of each theme.
+
+## Modification
+
+The general administrator can edit the themes (modify the title, the image associated, the abstract) and displace them in the tree.
+
+## Suppression
+
