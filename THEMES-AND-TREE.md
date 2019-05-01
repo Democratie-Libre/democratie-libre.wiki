@@ -21,7 +21,14 @@ Roots are created through the tree view.
 A child of a theme can be created through the view of each theme.
 
 ## Modification
+
+Any logged user can add a proposal or a discussion to a theme.
+
+## Administration
+
 The general administrator can edit the themes (modify the title, the image associated, the abstract) and displace them in the tree.
+
+He can also add a child to an existing theme.
 
 ## Suppression
 
