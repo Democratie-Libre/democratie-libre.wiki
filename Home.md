@@ -41,5 +41,6 @@ The administrator can move or delete (removal from the database) any post in a p
 
 The administrator can delete any public discussion (removal from the database).
 
-### View
+### View
+
 All the public discussion share the layout Discussion/layout_public_discussion, which inherits from the global layout.
