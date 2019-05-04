@@ -37,3 +37,5 @@ The suppression of a theme is possible for the general administrator only if the
 ?? If it has some discussions
 
 ?? If it has some children
+
+?? If it suppress a root that has children
