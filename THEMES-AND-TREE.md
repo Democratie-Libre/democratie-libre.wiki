@@ -10,7 +10,7 @@ The themes are implemented with the Theme class. Its main arguments are a $title
 
 ## ROOTS
 
-The themes that have no parent form the basis of the tree. They are called roots.
+The themes that have no parent ($parent = null) form the basis of the tree. They are called roots.
 
 ## Creation
 
