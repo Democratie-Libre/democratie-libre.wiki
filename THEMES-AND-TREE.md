@@ -34,8 +34,6 @@ He can also add a child to an existing theme.
 
 The suppression of a theme is possible for the general administrator only if the theme does not contain any proposal. It has to displace the proposals somewhere else in the tree before the suppression.
 
-?? If it has some discussions
+If a theme is suppressed, all the discussions associated will be suppressed from the database.
 
-?? If it has some children
-
-?? If it suppress a root that has children
+If the theme has some children, they will be reparented: if the suppressed theme had some parent, it will become the parent of the children. If the suppressed theme was a root, all its children will become some roots.
