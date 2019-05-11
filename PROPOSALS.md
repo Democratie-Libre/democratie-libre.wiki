@@ -45,6 +45,6 @@ Any logged user can create a public discussion in the forum of the proposal.
 
 ## Suppression
 
-Only the general administrator can suppress a proposal from the database.
+Only the general administrator can suppress a proposal from the database. The suppression of a proposal will cascade the suppression of the versioning of the proposal, the discussions, the articles, the versioning of the articles, the discussions of the articles.
 
 ?? Should the author be allowed to remove his proposal ?
