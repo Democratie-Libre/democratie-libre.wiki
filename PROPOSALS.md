@@ -2,7 +2,7 @@ A proposal represents a political project. It is necessarily classified in a the
 
 The proposals are implemented with the Proposal class. Its main arguments are:
 
-* $title (unique ?)
+* ?? $title (unique : is it necessary ?)
 * $abstract : a short description of 400 characters maximum
 * $motivation : a complete description of the motives
 * $articles : a proposal, as a standard law, is composed of articles, which are implemented by the Article class.
@@ -24,6 +24,8 @@ Any logged user can create a proposal through a theme view. The proposal will th
 There are two main ways to modify a proposal : the edition and the addition or the modification of an article.
 
 ### Edition of the proposal
+
+By editing a proposal the user can modify the title, the abstract and the general motives of the proposal.
 
 ?? The edition of a proposal can be done by the author, by the general administrator, or by any logged user if the proposal is a wiki. We will probably remove the last two possibilities. The general administrator should not have the right to edit the proposal, but should be able to moderate it (prevent its activity for a while, or move it from the tree, or hide it from public view in the worst case).
 
