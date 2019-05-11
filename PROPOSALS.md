@@ -39,3 +39,12 @@ Each article has its own space. Some discussions can be associated to it. It has
 
 Each time an article is modify, the versioning of the article is updated (an ArticleVersion entity is created), but also the versioning of the proposal (a ProposalVersion entity is created).
 
+## Discussions
+
+Any logged user can create a public discussion in the forum of the proposal.
+
+## Suppression
+
+Only the general administrator can suppress a proposal from the database.
+
+?? Should the author be allowed to remove his proposal ?
