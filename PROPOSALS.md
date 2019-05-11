@@ -23,10 +23,19 @@ Any logged user can create a proposal through a theme view. The proposal will th
 
 There are two main ways to modify a proposal : the edition and the addition or the modification of an article.
 
+Every time a modification is done, a snapshot of the proposal is done (a ProposalVersion object is created) to maintain the versioning.
+
 ### Edition of the proposal
 
 By editing a proposal the user can modify the title, the abstract and the general motives of the proposal.
 
-?? The edition of a proposal can be done by the author, by the general administrator, or by any logged user if the proposal is a wiki. We will probably remove the last two possibilities. The general administrator should not have the right to edit the proposal, but should be able to moderate it (prevent its activity for a while, or move it from the tree, or hide it from public view in the worst case).
+?? The edition of a proposal can be done by the author, by the general administrator, or by any logged user if the proposal is a wiki. We will probably remove the last two possibilities. The general administrator should not have the right to edit the proposal, but should be able to moderate it (prevent its activity for a while, or move it from the tree, or hide it from public view in the worst case). Those autorizations are implemented by the ProposalVoter class (edit right).
 
+### Add an article
+
+The user can also add an article. It will create an Article entity.
+
+Each article has its own space. Some discussions can be associated to it. It has its own versioning.
+
+Each time an article is modify, the versioning of the article is updated (an ArticleVersion entity is created), but also the versioning of the proposal (a ProposalVersion entity is created).
 
