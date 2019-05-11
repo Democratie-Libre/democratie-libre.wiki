@@ -60,7 +60,9 @@ Any logged user can create a private discussion with other chosen users. This ca
 
 The AddPrivateDiscussionType form manages the creation of a private discussion. This form has a field for the title of the discussion and an other one to choose among the other users (the members).
 
-The creator of the private discussion is by defaut its administrator (PrivateDiscussion.admin). 
+The creator of the private discussion is by defaut its administrator (PrivateDiscussion.admin).
+
+The unicity of the title is not checked: some different discussions can have the same title.
 
 ## Modification
 
