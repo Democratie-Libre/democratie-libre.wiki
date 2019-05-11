@@ -43,7 +43,9 @@ Each time an article is modify, the versioning of the article is updated (an Art
 
 Every logged user can support or contest a publish proposal. He can then access the proposal from his profile.
 
-The numbers of supporters/opponents is not made public to prevent any snowball effect. This functionality will probably be usefull in the next versions of the application when it will be possible to simulate some votes.
+The numbers of supporters/opponents should not be made public to prevent any snowball effect.
+
+This functionality will probably be usefull in the next versions of the application when it will be possible to simulate some votes.
 
 ## Discussions
 
