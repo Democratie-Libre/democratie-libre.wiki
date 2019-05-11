@@ -6,6 +6,8 @@ The proposals are implemented with the Proposal class. Its main arguments are:
 * $abstract : a short description of 400 characters maximum
 * $motivation : a complete description of the motives
 * $articles : a proposal, as a standard law, is composed of articles, which are implemented by the Article class.
+* $versionNumber
+* ?? $isAWiki : if the proposal is a wiki, every user can edit it. We will probably remove this behavior since we would like the author to be the moderator of the proposal. If there is no moderator anymore this task would go to the general moderation which would be to much work 
 * $theme : the theme it is classified in
 * $author : the author of the proposal and its administrator
 * $supporters : the users that support the proposal
@@ -15,6 +17,14 @@ The proposals are implemented with the Proposal class. Its main arguments are:
 
 ## Creation 
 
-Any logged user can create a proposal through a theme view. The proposal will then be classified in this theme and publicly visible.
+Any logged user can create a proposal through a theme view. The proposal will then be classified in this theme and publicly visible. The user becomes the author of the proposal.
 
-## 
+## Modification
+
+There are two main ways to modify a proposal : the edition and the addition or the modification of an article.
+
+### Edition of the proposal
+
+?? The edition of a proposal can be done by the author, by the general administrator, or by any logged user if the proposal is a wiki. We will probably remove the last two possibilities. The general administrator should not have the right to edit the proposal, but should be able to moderate it (prevent its activity for a while, or move it from the tree, or hide it from public view in the worst case).
+
+
