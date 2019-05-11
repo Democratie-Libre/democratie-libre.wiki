@@ -1,0 +1,1 @@
+A proposal represents a political project. It is necessarily classified in a theme.
