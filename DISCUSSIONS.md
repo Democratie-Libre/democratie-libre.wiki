@@ -22,6 +22,8 @@ Any logged user can create a public discussion. It can do it through the general
 
 It uses the EditDiscussionType form which asks only for the title of the discussion.
 
+The unicity of the title is not checked: some different discussions can have the same title.
+
 ## Modification
 ??  Once it has been created, only the administrator can edit the discussion.
 
