@@ -1,5 +1,9 @@
 A proposal represents a political project. It is necessarily classified in a theme.
 
+It contains a general motive and some articles that are written by the author.
+
+Some public discussions about the proposal can be opened by any logged user.
+
 The proposals are implemented with the Proposal class. Its main arguments are:
 
 * $title : not unique. Different proposals can have the same title, but the slug is unique.
