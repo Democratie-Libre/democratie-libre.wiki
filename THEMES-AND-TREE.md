@@ -4,7 +4,13 @@ The themes are supposed to give a proper way to classify the proposals written b
 
 The themes are managed by the general administration of the website.
 
-The themes are implemented with the Theme class. Its main arguments are a $title, an $abstract, $children which represents the descendant themes, $proposals which contains the proposals associated to the theme, $file which is the image associated to the theme, and $discussions which represents the discussions associated to it.
+The themes are implemented with the Theme class. Its main arguments are
+* $title
+* $abstract
+* $children: represents the descendant themes
+* $proposals : an array which contains the proposals associated to the theme
+* $file : image associated to the theme
+* $discussions which represents the public discussions about the theme.
 
 ?? Some other arguments are used to manage the hierarchy relation (Gedmo annotations).
 
