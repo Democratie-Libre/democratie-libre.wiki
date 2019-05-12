@@ -14,6 +14,8 @@ The themes are implemented with the Theme class. Its main arguments are
 
 Some other arguments are used to manage the hierarchy relation (Gedmo annotations).
 
+The tree architecture is implemented using [DoctrineExtensions](https://github.com/Atlantic18/DoctrineExtensions/blob/v2.4.x/doc/tree.md)
+
 ## ROOTS
 
 The themes that have no parent ($parent = null) form the basis of the tree. They are called roots.
