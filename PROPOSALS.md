@@ -4,6 +4,8 @@ It contains a general motive and some articles that are written by the author. T
 
 Some public discussions about the all proposal - or a particular article - can be opened by any logged user.
 
+Starting from the first publication, a proposal is versioned. Each modification is saved. Anyone can view the history of a proposal.
+
 The proposals are implemented with the Proposal class. Its main arguments are:
 
 * $title : not unique. Different proposals can have the same title, but the slug is unique.
