@@ -5,7 +5,7 @@ The themes are supposed to give a proper way to classify the proposals written b
 The themes are managed by the general administration of the website.
 
 The themes are implemented with the Theme class. Its main arguments are
-* $title : unicity not required
+* $title (the unicity is not required)
 * $abstract
 * $children: represents the descendant themes
 * $proposals : an array which contains the proposals associated to the theme
