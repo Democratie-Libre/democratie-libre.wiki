@@ -1,6 +1,6 @@
 A proposal represents a political project. It is necessarily classified in a theme.
 
-It contains a general motive and some articles that are written by the author.
+It contains a general motive and some articles that are written by the author. The general motive gives the general idea of the project. It should be understandable by anyone. The articles are supposed to give the details of the project in juridical terms. Each article is also motivated.
 
 Some public discussions about the proposal can be opened by any logged user.
 
