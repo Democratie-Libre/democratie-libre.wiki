@@ -2,7 +2,7 @@ A proposal represents a political project. It is necessarily classified in a the
 
 The proposals are implemented with the Proposal class. Its main arguments are:
 
-* ?? $title (unique : is it necessary ?)
+* $title : not unique. Different proposals can have the same title, but the slug is unique.
 * $abstract : a short description of 400 characters maximum
 * $motivation : a complete description of the motives
 * $articles : a proposal, as a standard law, is composed of articles, which are implemented by the Article class.
