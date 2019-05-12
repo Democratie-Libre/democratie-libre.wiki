@@ -12,9 +12,7 @@ The themes are implemented with the Theme class. Its main arguments are
 * $file : image associated to the theme
 * $discussions which represents the public discussions about the theme.
 
-Some other arguments are used to manage the hierarchy relation (Gedmo annotations).
-
-The tree architecture is implemented using [DoctrineExtensions](https://github.com/Atlantic18/DoctrineExtensions/blob/v2.4.x/doc/tree.md).
+Some other arguments are used to manage the hierarchy relation. The tree architecture is implemented using [DoctrineExtensions](https://github.com/Atlantic18/DoctrineExtensions/blob/v2.4.x/doc/tree.md).
 
 ## ROOTS
 
