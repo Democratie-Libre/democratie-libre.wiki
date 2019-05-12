@@ -51,6 +51,10 @@ This functionality will probably be usefull in the next versions of the applicat
 
 Any logged user can create a public discussion in the forum of the proposal.
 
+## Displacement
+
+The general administrator can move a proposal to another theme.
+
 ## Suppression
 
 Only the general administrator can suppress a proposal from the database. The suppression of a proposal will cascade the suppression of the versioning of the proposal, the discussions, the articles, the versioning of the articles, the discussions of the articles.
